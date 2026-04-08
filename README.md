@@ -31,8 +31,8 @@
 ### Publications
 [RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection](https://github.com/leeyejin1231/RV-HATE) | **Y Lee**, H Ahn, YS Han | ACL 2026  
 [AmpleHate: Amplify target-context relationships for implicit hate speech detection](https://github.com/leeyejin1231/AmpleHate) | **Y Lee**, J Hahn, H Ahn, YS Han | EMNLP 2025  
-[KOTOX: A Korean Toxic Text for Obfuscation and Detoxification](https://github.com/leeyejin1231/KOTOX) | **Y Lee**, SH Kim, H Jin, D Kim, Y Kim, YS Han | Underreview  
-[How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs](https://arxiv.org/abs/2601.03662) | SH Kim, H Jin, **Y Lee**, YS Han | Underreview  
+<!--[KOTOX: A Korean Toxic Text for Obfuscation and Detoxification](https://github.com/leeyejin1231/KOTOX) | **Y Lee**, SH Kim, H Jin, D Kim, Y Kim, YS Han | Underreview
+[How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs](https://arxiv.org/abs/2601.03662) | SH Kim, H Jin, **Y Lee**, YS Han | Underreview--> 
 
 ### Patent
 [THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289
