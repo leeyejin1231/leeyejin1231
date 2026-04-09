@@ -19,8 +19,7 @@
 > **Industry-Academic Collaboration Projet** | Sungkyunkwan Univ, Shinhan Bank | May 2021 - Dec 2021  
 
 ### Awards
-- **3rd K-AI Manufacturing Data Analysis Competition** (2023) | Ministry of SMEs and Startups, Smart Manufacturing Innovation Promotion Group, KAIST | Grand Prize  
-- **3rd AI·ICT Creative & Free-topic Project Competition** (2023)| Sungkyunkwan Univ, Ministry of Science and ICT | Ranked 5th
+- **3rd K-AI Manufacturing Data Analysis Competition** (2023) | KAIST, Ministry of SMEs and Startups, Smart Manufacturing Innovation Promotion Group | Grand Prize  
 - **Outstanding Open Source Software Student** (2022, 2023) | College of Software, Sungkyunkwan Univ | Encouragement Award  
 - [2023 AI HACKATHON](https://github.com/sweet-muffin/skillink) | Udemy Curation, Wanted, JoCoding | 3rd Place  
 - [2023 Spring Research Paper and Project Presentation](https://github.com/skku-skku/Record-summary-qa-system) | College of Software, Sungkyunkwan Univ | Best Presentation Award  
@@ -35,4 +34,9 @@
 [How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs](https://arxiv.org/abs/2601.03662) | SH Kim, H Jin, **Y Lee**, YS Han | Underreview--> 
 
 ### Patent
-[THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289
+IMPLICIT HATE SPEECH DETECTION APPARATUS BASED ON TARGET-CONTEXT RELATION AMPLIFICATION | 19/551,450 (출원)  
+다중모듈 강화학습을 통한 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0200617 (출원)  
+대상-문맥 관계 증폭 기반 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0194914 (출원)  
+[THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289 (출원)  
+
+<!--- **3rd AI·ICT Creative & Free-topic Project Competition** (2023)| Sungkyunkwan Univ, Ministry of Science and ICT | Ranked 5th-->
