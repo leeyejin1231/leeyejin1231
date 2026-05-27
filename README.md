@@ -4,8 +4,10 @@
     <img src="assets/is_robot.png" width="210"> 
   </a>
   
-  📫 **email** | ssgyejin@gmail.com · 
-  📝 **blog** | <a href="https://velog.io/@leeyejin1231">두꺼비는 두껍다</a>
+  📫 **email** | ssgyejin@gmail.com ·  
+  📝 **blog** | <a href="https://velog.io/@leeyejin1231">두꺼비는 두껍다</a>  
+  [**homepage**](homepagehttps://github.com/leeyejin1231/profile/deployments/github-pages) fine the easter eggs 🥚🥚
+  
 
 </div>
 
