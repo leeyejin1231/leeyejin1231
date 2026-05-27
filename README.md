@@ -6,7 +6,7 @@
   
   📫 **email** | ssgyejin@gmail.com ·  
   📝 **blog** | <a href="https://velog.io/@leeyejin1231">두꺼비는 두껍다</a>  
-  [homepage](https://github.com/leeyejin1231/profile/deployments/github-pages) find the easter eggs 🥚🥚
+  [homepage](https://leeyejin1231.github.io/profile/) find the easter eggs 🥚🥚
   
 
 </div>
