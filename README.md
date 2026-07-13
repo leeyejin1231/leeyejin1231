@@ -4,7 +4,7 @@
     <img src="assets/is_robot.png" width="210"> 
   </a>
   
-  📫 **email** | ssgyejin@gmail.com ·  
+  📫 **email** | ssgyejin@gmail.com    
   📝 **blog** | <a href="https://velog.io/@leeyejin1231">두꺼비는 두껍다</a>  
   [homepage](https://leeyejin1231.github.io/profile/) find the easter eggs 🥚🥚
   
