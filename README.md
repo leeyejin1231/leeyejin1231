@@ -35,10 +35,10 @@
 <!--[KOTOX: A Korean Toxic Text for Obfuscation and Detoxification](https://github.com/leeyejin1231/KOTOX) | **Y Lee**, SH Kim, H Jin, D Kim, Y Kim, YS Han | Underreview
 [How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs](https://arxiv.org/abs/2601.03662) | SH Kim, H Jin, **Y Lee**, YS Han | Underreview--> 
 
-### Patent
+<!--### Patent
 IMPLICIT HATE SPEECH DETECTION APPARATUS BASED ON TARGET-CONTEXT RELATION AMPLIFICATION | 19/551,450 (출원)  
 다중모듈 강화학습을 통한 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0200617 (출원)  
 대상-문맥 관계 증폭 기반 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0194914 (출원)  
-[THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289 (출원)  
+[THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289 (출원)  -->
 
 <!--- **3rd AI·ICT Creative & Free-topic Project Competition** (2023)| Sungkyunkwan Univ, Ministry of Science and ICT | Ranked 5th-->
