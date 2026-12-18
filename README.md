@@ -30,14 +30,16 @@
 - [1st 9oormthon](https://github.com/99ulling/99ulling) (2022) | kakao, goorm | Grand Prize
 
 ### Publications
+[Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models](https://github.com/leeyejin1231/DLM_Steering) | **Y Lee**, US Kim, YS Han | ICLR 2027  
+[CRaFT: Circuit-Guided Refusal Feature Selection via Cross-Layer Transcoders](https://arxiv.org/abs/2604.01604) | SH Kim, HD Jin, **YJ Lee**, YS Han | AAAI 2027  
 [RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection](https://github.com/leeyejin1231/RV-HATE) | **Y Lee**, H Ahn, YS Han | ACL 2026  
 [AmpleHate: Amplify target-context relationships for implicit hate speech detection](https://github.com/leeyejin1231/AmpleHate) | **Y Lee**, J Hahn, H Ahn, YS Han | EMNLP 2025  
 <!--[KOTOX: A Korean Toxic Text for Obfuscation and Detoxification](https://github.com/leeyejin1231/KOTOX) | **Y Lee**, SH Kim, H Jin, D Kim, Y Kim, YS Han | Underreview
 [How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs](https://arxiv.org/abs/2601.03662) | SH Kim, H Jin, **Y Lee**, YS Han | Underreview--> 
 
-<!--### Patent
-IMPLICIT HATE SPEECH DETECTION APPARATUS BASED ON TARGET-CONTEXT RELATION AMPLIFICATION | 19/551,450 (출원)  
-다중모듈 강화학습을 통한 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0200617 (출원)  
+### Patent
+IMPLICIT HATE SPEECH DETECTION APPARATUS BASED ON TARGET-CONTEXT RELATION AMPLIFICATION | 19/551,450 
+<!--다중모듈 강화학습을 통한 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0200617 (출원)  
 대상-문맥 관계 증폭 기반 암시적 혐오 표현 탐지 장치 및 방법 | 10-2025-0194914 (출원)  
 [THE CARING SEAT IN A PUBLIC TRANSPORTATION](https://github.com/leeyejin1231/JKJproject) | 10-2020-0000289 (출원)  -->
 
